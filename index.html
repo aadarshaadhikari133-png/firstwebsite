@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krisha Gym — Strength. Discipline. Evolution.</title>
+    <meta
+      name="description"
+      content="Krisha Gym is a premier strength, conditioning, and personal training club built to help you lift heavier, move faster, and transform consistently."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/krisha-gym-logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Sticky Navigation -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="Krisha Gym Home">
+          <!-- Custom Krisha Gym Emblem SVG -->
+          <svg class="brand-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="navEmber" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FF6B1A" />
+                <stop offset="100%" stop-color="#FF3D00" />
+              </linearGradient>
+              <linearGradient id="navSteel" x1="12" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#222631" />
+                <stop offset="100%" stop-color="#111319" />
+              </linearGradient>
+            </defs>
+            <polygon points="18,4 46,4 60,18 60,46 46,60 18,60 4,46 4,18" fill="url(#navSteel)" stroke="url(#navEmber)" stroke-width="2.5" />
+            <path d="M20 10H44L54 20V44L44 54H20L10 44V20L20 10Z" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.2" />
+            <rect x="18" y="16" width="6.5" height="32" rx="1.5" fill="#F8FAFC" />
+            <rect x="15.5" y="14" width="11.5" height="3" rx="1" fill="url(#navEmber)" />
+            <rect x="15.5" y="47" width="11.5" height="3" rx="1" fill="url(#navEmber)" />
+            <path d="M26.5 31.5L40.5 16H48.5L34.5 31.5L48.5 48H40.2L26.5 32.5V31.5Z" fill="url(#navEmber)" />
+            <rect x="44" y="29.5" width="7" height="4.5" rx="1" fill="#F8FAFC" />
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">KRISHA <span>GYM</span></span>
+            <span class="brand-tag">Strength &amp; Conditioning</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links">
+            <li><a href="#facility">Facility</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#coaches">Coaches</a></li>
+            <li><a href="#membership">Membership</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#join" class="btn btn-primary btn-sm">7-Day Free Pass</a>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="navToggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#facility">Facility</a>
+      <a href="#programs">Programs</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#membership">Membership</a>
+      <a href="#join" class="btn btn-primary">Claim 7-Day Free Pass</a>
+    </div>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-bg">
+          <img src="assets/hero-gym.jpg" alt="Krisha Gym luxury strength training floor with Olympic racks and calibrated plates" />
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="dot"></span>
+              Open Daily • 5:00 AM – 11:00 PM
+            </div>
+
+            <h1 class="hero-title">
+              Forge Real <span class="highlight">Strength</span> Every Single Day.
+            </h1>
+
+            <p class="hero-desc">
+              Welcome to <strong>Krisha Gym</strong> — a high-performance training sanctuary equipped with calibrated competition iron, athletic turf lanes, and certified coaches dedicated to measurable results.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#join" class="btn btn-primary">Start Your 7-Day Free Trial</a>
+              <a href="#programs" class="btn btn-outline">Explore Training Zones</a>
+            </div>
+
+            <div class="hero-stats">
+              <div>
+                <div class="stat-value">14,500<span>+</span></div>
+                <div class="stat-label">Sq. Ft. Training Floor</div>
+              </div>
+              <div>
+                <div class="stat-value">18<span>+</span></div>
+                <div class="stat-label">Olympic Squat Racks</div>
+              </div>
+              <div>
+                <div class="stat-value">40<span>+</span></div>
+                <div class="stat-label">Weekly Guided Classes</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Facility Split Section -->
+      <section class="section" id="facility">
+        <div class="container split-grid">
+          <div class="media-frame">
+            <img src="assets/training-floor.jpg" alt="Athlete chalking hands before lifting at Krisha Gym" />
+            <div class="media-caption">
+              <div>
+                <strong>Built For Focus</strong>
+                <span>Zero clutter. Competition bars, turf lanes &amp; recovery lounge.</span>
+              </div>
+              <a href="#join" class="btn btn-primary btn-sm">Book Tour</a>
+            </div>
+          </div>
+
+          <div>
+            <span class="eyebrow">The Krisha Standard</span>
+            <h2 class="section-title">Everything You Need To Train Without Limits</h2>
+            <p class="section-subtitle">
+              Whether you are stepping under a barbell for the first time or preparing for competition, Krisha Gym pairs industrial-grade equipment with supportive coaching.
+            </p>
+
+            <div class="feature-list">
+              <div class="feature-item">
+                <div class="feature-icon">01</div>
+                <div>
+                  <h3>Calibrated Iron &amp; Competition Platforms</h3>
+                  <p>8 deadlift platforms, competition-grade barbells, dumbbells up to 65 kg, and biomechanically tuned selectorized machines.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">02</div>
+                <div>
+                  <h3>25-Meter Athletic Conditioning Turf</h3>
+                  <p>Push sleds, battle ropes, kettlebell racks, and plyo boxes designed for explosive athletic speed and endurance.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">03</div>
+                <div>
+                  <h3>Progress Tracking &amp; Recovery Zone</h3>
+                  <p>Monthly body-composition check-ins, dedicated stretching studio, cold-towel service, and post-workout protein bar.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Training Programs -->
+      <section class="section section-alt" id="programs">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Training Disciplines</span>
+            <h2 class="section-title">Programs Tailored To Your Goals</h2>
+            <p class="section-subtitle">
+              Structured training blocks designed by Krisha Gym coaches so you never waste a workout guessing what to do next.
+            </p>
+          </div>
+
+          <div class="programs-grid">
+            <article class="program-card">
+              <div>
+                <div class="program-num">01</div>
+                <h3>Strength &amp; Hypertrophy</h3>
+                <p>Progressive overload programming focused on compound lifts, lean muscle gain, and balanced physique development.</p>
+              </div>
+              <div class="program-meta">
+                <span class="tag">4–5 Days/Wk</span>
+                <span class="tag">All Levels</span>
+              </div>
+            </article>
+
+            <article class="program-card">
+              <div>
+                <div class="program-num">02</div>
+                <h3>HIIT &amp; Metcon</h3>
+                <p>High-energy interval conditioning using ski ergs, assault bikes, sleds, and kettlebells to torch fat and elevate stamina.</p>
+              </div>
+              <div class="program-meta">
+                <span class="tag">45 Mins</span>
+                <span class="tag">High Burn</span>
+              </div>
+            </article>
+
+            <article class="program-card">
+              <div>
+                <div class="program-num">03</div>
+                <h3>Olympic &amp; Powerlifting</h3>
+                <p>Technical coaching on squat, bench, deadlift, clean, and snatch mechanics with video bar-path feedback.</p>
+              </div>
+              <div class="program-meta">
+                <span class="tag">Small Group</span>
+                <span class="tag">Coach Led</span>
+              </div>
+            </article>
+
+            <article class="program-card">
+              <div>
+                <div class="program-num">04</div>
+                <h3>Mobility &amp; Athletic Core</h3>
+                <p>Joint-health, spinal stability, and deep fascial recovery sessions that keep you lifting pain-free year-round.</p>
+              </div>
+              <div class="program-meta">
+                <span class="tag">Recovery</span>
+                <span class="tag">Flexibility</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Weekly Schedule -->
+      <section class="section" id="schedule">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Live Timetable</span>
+            <h2 class="section-title">Weekly Group Class Schedule</h2>
+            <p class="section-subtitle">
+              Filter by day and reserve your spot in advance. Small class caps ensure every member gets hands-on form coaching.
+            </p>
+          </div>
+
+          <div class="day-tabs" role="tablist" aria-label="Schedule Day Filter">
+            <button type="button" class="day-tab active" data-day="mon">Monday</button>
+            <button type="button" class="day-tab" data-day="tue">Tuesday</button>
+            <button type="button" class="day-tab" data-day="wed">Wednesday</button>
+            <button type="button" class="day-tab" data-day="thu">Thursday</button>
+            <button type="button" class="day-tab" data-day="fri">Friday</button>
+            <button type="button" class="day-tab" data-day="sat">Saturday</button>
+            <button type="button" class="day-tab" data-day="sun">Sunday</button>
+          </div>
+
+          <div class="schedule-grid" id="scheduleGrid"></div>
+        </div>
+      </section>
+
+      <!-- Coaches -->
+      <section class="section section-alt" id="coaches">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Coaching Team</span>
+            <h2 class="section-title">Meet Your Krisha Gym Mentors</h2>
+            <p class="section-subtitle">
+              Certified strength specialists, former competitive athletes, and passionate educators invested in your longevity.
+            </p>
+          </div>
+
+          <div class="coaches-grid">
+            <article class="coach-card">
+              <div class="coach-avatar">AV</div>
+              <div>
+                <span class="coach-role">Head Strength Coach • CSCS</span>
+                <h3>Aarav Verma</h3>
+              </div>
+              <p>9+ years coaching powerlifting and athletic strength. Specializes in barbell mechanics, squat mastery, and injury-resilient programming.</p>
+              <div class="program-meta">
+                <span class="tag">Powerlifting</span>
+                <span class="tag">Barbell Tech</span>
+              </div>
+            </article>
+
+            <article class="coach-card">
+              <div class="coach-avatar">PS</div>
+              <div>
+                <span class="coach-role">Conditioning Lead • NASM</span>
+                <h3>Priya Sharma</h3>
+              </div>
+              <p>Endurance athlete and metabolic conditioning specialist helping busy professionals drop body fat while building unstoppable engine power.</p>
+              <div class="program-meta">
+                <span class="tag">Metcon HIIT</span>
+                <span class="tag">Nutrition</span>
+              </div>
+            </article>
+
+            <article class="coach-card">
+              <div class="coach-avatar">RK</div>
+              <div>
+                <span class="coach-role">Hypertrophy &amp; Mobility Coach</span>
+                <h3>Rohan Kulkarni</h3>
+              </div>
+              <p>Combines evidence-based muscle hypertrophy splits with functional joint mobility so you build size without stiffness.</p>
+              <div class="program-meta">
+                <span class="tag">Body Recomp</span>
+                <span class="tag">Mobility</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Membership Pricing -->
+      <section class="section" id="membership">
+        <div class="container">
+          <div class="section-header centered">
+            <span class="eyebrow">Transparent Pricing</span>
+            <h2 class="section-title">Choose Your Membership</h2>
+            <p class="section-subtitle">
+              No hidden maintenance fees or surprise lock-ins. Pause or upgrade whenever your schedule changes.
+            </p>
+          </div>
+
+          <div class="billing-toggle-wrap">
+            <span class="billing-label active" id="monthlyLabel">Monthly</span>
+            <button
+              type="button"
+              class="switch"
+              id="billingSwitch"
+              role="switch"
+              aria-checked="false"
+              aria-label="Toggle annual billing discount"
+            ></button>
+            <span class="billing-label" id="annualLabel">Annual</span>
+            <span class="save-pill">Save 20%</span>
+          </div>
+
+          <div class="pricing-grid">
+            <!-- Tier 1 -->
+            <article class="plan-card">
+              <h3 class="plan-name">Essential</h3>
+              <p class="plan-desc">Full open-floor access to all strength racks, machines, and cardio zones.</p>
+              <div class="plan-price">
+                <span class="plan-currency">$</span>
+                <span class="plan-amount" data-monthly="39" data-annual="31">39</span>
+                <span class="plan-period">/month</span>
+              </div>
+              <ul class="plan-features">
+                <li>Unlimited gym floor access (5 AM – 11 PM)</li>
+                <li>Locker rooms, showers &amp; digital lockers</li>
+                <li>1 complimentary onboarding assessment</li>
+                <li>Free baseline workout blueprint</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-full select-plan-btn" data-plan="Essential">
+                Select Essential
+              </button>
+            </article>
+
+            <!-- Tier 2 -->
+            <article class="plan-card popular">
+              <span class="popular-badge">Most Popular</span>
+              <h3 class="plan-name">Performance</h3>
+              <p class="plan-desc">Unlimited floor access plus unlimited coach-led group classes &amp; tracking.</p>
+              <div class="plan-price">
+                <span class="plan-currency">$</span>
+                <span class="plan-amount" data-monthly="69" data-annual="55">69</span>
+                <span class="plan-period">/month</span>
+              </div>
+              <ul class="plan-features">
+                <li>Everything in Essential membership</li>
+                <li>Unlimited Strength, HIIT &amp; Mobility classes</li>
+                <li>Monthly InBody composition scan</li>
+                <li>2 guest passes every month</li>
+              </ul>
+              <button type="button" class="btn btn-primary btn-full select-plan-btn" data-plan="Performance">
+                Select Performance
+              </button>
+            </article>
+
+            <!-- Tier 3 -->
+            <article class="plan-card">
+              <h3 class="plan-name">Elite 1-on-1</h3>
+              <p class="plan-desc">Dedicated personal coaching, custom nutrition macros, and priority recovery.</p>
+              <div class="plan-price">
+                <span class="plan-currency">$</span>
+                <span class="plan-amount" data-monthly="149" data-annual="119">149</span>
+                <span class="plan-period">/month</span>
+              </div>
+              <ul class="plan-features">
+                <li>Everything in Performance membership</li>
+                <li>4 private 1-on-1 personal training sessions/mo</li>
+                <li>Custom macro &amp; meal habit coaching</li>
+                <li>Priority class booking &amp; laundry service</li>
+              </ul>
+              <button type="button" class="btn btn-outline btn-full select-plan-btn" data-plan="Elite 1-on-1">
+                Select Elite
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Tools + Free Trial Booking -->
+      <section class="section section-alt" id="join">
+        <div class="container interactive-grid">
+          <!-- BMI & Calorie Calculator -->
+          <div class="panel-card">
+            <span class="eyebrow">Quick Assessment</span>
+            <h3>BMI &amp; Daily Calorie Target</h3>
+            <p>Check your baseline BMI and estimated daily calorie &amp; protein target before your first session.</p>
+
+            <form id="bmiForm">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="calcHeight">Height (cm)</label>
+                  <input type="number" id="calcHeight" class="form-control" placeholder="e.g. 175" min="100" max="250" required />
+                </div>
+                <div class="form-group">
+                  <label for="calcWeight">Weight (kg)</label>
+                  <input type="number" id="calcWeight" class="form-control" placeholder="e.g. 74" min="30" max="250" required />
+                </div>
+                <div class="form-group full">
+                  <label for="calcGoal">Primary Goal</label>
+                  <select id="calcGoal" class="form-control">
+                    <option value="recomp">Body Recomposition / Maintain</option>
+                    <option value="fat-loss">Fat Loss &amp; Conditioning</option>
+                    <option value="muscle">Lean Muscle &amp; Strength Gain</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-outline btn-full">Calculate My Targets</button>
+            </form>
+
+            <div class="bmi-result" id="bmiResult" aria-live="polite"></div>
+          </div>
+
+          <!-- 7-Day Free Pass Form -->
+          <div class="panel-card">
+            <span class="eyebrow">Start Today</span>
+            <h3>Claim Your 7-Day Free Pass</h3>
+            <p>Drop your details below to book a guided facility tour or try any group class on the house.</p>
+
+            <form id="trialForm">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="trialName">Full Name</label>
+                  <input type="text" id="trialName" class="form-control" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label for="trialPhone">Phone / WhatsApp</label>
+                  <input type="tel" id="trialPhone" class="form-control" placeholder="+1 (555) 234-5678" required />
+                </div>
+                <div class="form-group full">
+                  <label for="trialEmail">Email Address</label>
+                  <input type="email" id="trialEmail" class="form-control" placeholder="you@example.com" required />
+                </div>
+                <div class="form-group full">
+                  <label for="trialProgram">Preferred Program or Class</label>
+                  <select id="trialProgram" class="form-control">
+                    <option value="7-Day Open Gym Trial">7-Day Open Gym Trial</option>
+                    <option value="Strength & Hypertrophy">Strength &amp; Hypertrophy</option>
+                    <option value="HIIT & Metcon Conditioning">HIIT &amp; Metcon Conditioning</option>
+                    <option value="1-on-1 Personal Coaching">1-on-1 Personal Coaching</option>
+                    <option value="Performance Membership">Performance Membership</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Reserve Free Pass</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-header centered">
+            <span class="eyebrow">Questions</span>
+            <h2 class="section-title">Frequently Asked</h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item open">
+              <button type="button" class="faq-trigger">
+                <span>Is Krisha Gym suitable for complete beginners?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                <p>Absolutely. Every new member receives a 1-on-1 onboarding session where a coach walks you through proper form, machine setup, and a personalized starter plan.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger">
+                <span>What are your opening hours?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                <p>Krisha Gym is open 7 days a week from 5:00 AM to 11:00 PM, including early-morning and late-evening coached classes.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger">
+                <span>Can I freeze or cancel my membership anytime?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-body">
+                <p>Yes. Monthly memberships require zero long-term lock-in, and you can freeze your plan for travel or recovery at no extra charge.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="#top" class="brand" style="margin-bottom: 1rem;">
+              <img src="assets/krisha-gym-logo.svg" alt="Krisha Gym Logo" class="brand-logo" />
+              <div class="brand-text">
+                <span class="brand-name">KRISHA <span>GYM</span></span>
+                <span class="brand-tag">Strength. Discipline. Evolution.</span>
+              </div>
+            </a>
+            <p class="footer-text">
+              A modern strength &amp; conditioning club engineered for consistent progress, supportive community, and lasting results.
+            </p>
+          </div>
+
+          <div>
+            <h4>Explore</h4>
+            <ul class="footer-links">
+              <li><a href="#facility">Our Facility</a></li>
+              <li><a href="#programs">Training Programs</a></li>
+              <li><a href="#schedule">Class Timetable</a></li>
+              <li><a href="#membership">Memberships</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Hours</h4>
+            <ul class="footer-links">
+              <li class="footer-text">Mon – Fri: 5:00 AM – 11:00 PM</li>
+              <li class="footer-text">Saturday: 6:00 AM – 10:00 PM</li>
+              <li class="footer-text">Sunday: 7:00 AM – 9:00 PM</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Location &amp; Contact</h4>
+            <ul class="footer-links">
+              <li class="footer-text">420 Ironworks Avenue, Fitness District</li>
+              <li><a href="tel:+15552345678">+1 (555) 234-5678</a></li>
+              <li><a href="mailto:hello@krishagym.com">hello@krishagym.com</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Krisha Gym. All rights reserved.</span>
+          <span>Designed with precision for strength athletes.</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

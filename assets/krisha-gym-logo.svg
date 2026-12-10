@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Krisha Gym Logo">
+  <defs>
+    <linearGradient id="kgEmber" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B1A"/>
+      <stop offset="100%" stop-color="#FF3D00"/>
+    </linearGradient>
+    <linearGradient id="kgSteel" x1="12" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222631"/>
+      <stop offset="100%" stop-color="#111319"/>
+    </linearGradient>
+  </defs>
+  <!-- Octagonal Athletic Plate Shield -->
+  <polygon points="18,4 46,4 60,18 60,46 46,60 18,60 4,46 4,18" fill="url(#kgSteel)" stroke="url(#kgEmber)" stroke-width="2.5"/>
+  <!-- Inner subtle weight-plate ring segments -->
+  <path d="M20 10H44L54 20V44L44 54H20L10 44V20L20 10Z" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.2"/>
+  <!-- Vertical Barbell Pillar of 'K' -->
+  <rect x="18" y="16" width="6.5" height="32" rx="1.5" fill="#F8FAFC"/>
+  <!-- Barbell Plate Caps Top/Bottom -->
+  <rect x="15.5" y="14" width="11.5" height="3" rx="1" fill="url(#kgEmber)"/>
+  <rect x="15.5" y="47" width="11.5" height="3" rx="1" fill="url(#kgEmber)"/>
+  <!-- Kinetic Upper & Lower 'K' Slash + 'G' Hook -->
+  <path d="M26.5 31.5L40.5 16H48.5L34.5 31.5L48.5 48H40.2L26.5 32.5V31.5Z" fill="url(#kgEmber)"/>
+  <!-- Subtle Strength Notch on Right -->
+  <rect x="44" y="29.5" width="7" height="4.5" rx="1" fill="#F8FAFC"/>
+</svg>
